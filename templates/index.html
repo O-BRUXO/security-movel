@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Prevenção Móvel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/pintor.css') }}">
+</head>
+
+<body>
+    <header>
+        <h1>Guia de Prevenção Móvel</h1>
+
+        <img src="{{ url_for('static', filename='img/jr.png') }}" class="logo-jr" alt="JR Produtora">
+    </header>
+
+    <main class="container-unico">
+
+        <section id="sobre" class="bloco-conteudo">
+            <h2>Seu celular guarda muito mais do que fotos:</h2>
+
+
+            <ul>
+                <li>Pix</li>
+                <li>Documentos</li>
+                <li>Banco</li>
+                <li>WhatsApp</li>
+                <li>E-mail</li>
+                <li>Fotos e Vídeos Privados</li>
+
+            </ul>
+            <p><strong>Você está preparado caso ele seja perdido ou roubado?</strong></p>
+            <p>Seguindo os passos apresentados a seguir, sua preocupação com seus dados pessoais irá diminuir. Além de
+                proteger seu aparelho, você conhecerá funcionalidades de proteção.</p>
+
+
+       <h2>Resumo rápido de proteção</h2>
+
+<ul>
+    <li> Ative o Localizador do celular.</li>
+    <li> Faça backup das suas fotos e vídeos.</li>
+    <li> Use uma senha forte para desbloquear o aparelho.</li>
+    <li> Proteja o WhatsApp e os aplicativos do banco com senha.</li>
+    <li> Guarde o número do IMEI do celular.</li>
+    <li> Evite andar com o celular exposto na rua.</li>
+</ul>
+        </section>
+
+        <section id="localizador" class="bloco-conteudo">
+            <h2>Passo 1: Como ativar o Localizador e funções do Gmail que podem ajudar</h2>
+            <p>Como desativei o localizador do meu celular em uma experiência própria, a localização do aparelho foi
+                dificultada. Por esse motivo, o recurso não deve ser <strong> desabilitado!</strong></p>
+            <p>Além disso, você sabia que o Gmail tem muitas funções que podem ajudar?</p>
+            <ul>
+                <li>Em caso de perda do aparelho, você pode bloqueá-lo, deixar uma mensagem ou até emitir um som no
+                    aparelho para facilitar sua localização. Exemplo abaixo:</li> <br>
+                <video controls class="video-site">
+                    <source src="{{ url_for('static', filename='video/short.mp4') }}" type="video/mp4">
+                    O seu navegador não suporta a reprodução de vídeos.
+                </video>
+            </ul>
+
+            <div class="grid-passos">
+                <div class="passo android">
+                    <h3>No Android:</h3>
+                    <p>1. Vá em Configurações > Google.</p>
+                    <p>2. Toque em "Encontre meu Dispositivo" e verifique que está ativado!</p>
+                    <p>Tutorial para Android:</p>
+
+                    <video controls class="video-site">
+                        <source src="{{ url_for('static', filename='video/lo.mp4') }}" type="video/mp4">
+
+                    </video>
+                </div>
+            </div>
+            <br>
+            <div class="passo ios">
+                <h3>No iPhone:</h3>
+                <p>1. Vá em Ajustes > [Seu Nome].</p>
+                <p>2. Toque em Buscar > Buscar iPhone e ative.</p>
+                <h4>Tutorial para iPhone:</h4>
+                <video controls class="video-site">
+                    <source src="{{ url_for('static', filename='video/localizador pho.mp4') }}" type="video/mp4">
+                    O seu navegador não suporta a reprodução de vídeos.
+                </video>
+            </div>
+            <div class="video-container">
+
+            </div>
+
+        </section>
+
+        <section id="senhas" class="bloco-conteudo">
+            <h2>Passo 2: Coloque senha no WhatsApp, nas contas bancárias, na galeria, entre outros</h2>
+            <p>Aplicativos como galeria, jogos e redes sociais não possuem configuração própria de bloqueio por senha.
+            </p>
+            <p> Porém, este aplicativo foi desenvolvido para resolver esse problema: </p>
+            <video controls class="video-site">
+                <source src="{{ url_for('static', filename='video/asasa.mp4') }}" type="video/mp4">
+                O seu navegador não suporta a reprodução de vídeos.
+            </video>
+            <div class="alerta-senha">
+                <a href="https://play.google.com/store/apps/details?id=applock.lockapps.fingerprint.password.lockit">link
+                    do aplicativo</a>
+
+
+
+
+                <h3><strong>Evite senhas óbvias</strong></h3>
+
+            </div>
+
+
+            <p>Como colocar senha no WhatsApp:</p>
+            <video controls class="video-site">
+                <source src="{{ url_for('static', filename='video/zap.mp4') }}" type="video/mp4">
+                O seu navegador não suporta a reprodução de vídeos.
+            </video>
+
+        </section>
+
+
+        <section id="nuvem" class="bloco-conteudo">
+            <h2>Passo 3: Como colocar suas fotos na nuvem do Google</h2>
+            <p>Colocar as fotos na nuvem é importante, pois garante que, caso você perca seu aparelho, poderá recuperar
+                suas fotos e vídeos.</p>
+            <div class="alerta-seguranca">
+
+                <p> Vídeo explicativo:</p>
+                <video controls class="video-site">
+                    <source src="{{ url_for('static', filename='video/nuvem.mp4') }}" type="video/mp4">
+                    O seu navegador não suporta a reprodução de vídeos.
+                </video>
+
+                <h3>Como configurar:</h3>
+                <p><b>Android:</b> No app Google Fotos > Foto de perfil > Configurações > Backup.</p>
+                <video controls class="video-site">
+                    <source src="{{ url_for('static', filename='video/andorid.mp4') }}" type="video/mp4">
+                    O seu navegador não suporta a reprodução de vídeos.
+                </video>
+
+                <p><b>iPhone:</b> Em Ajustes > [Seu Nome] > iCloud > Fotos e ative.</p>
+                <video controls class="video-site">
+                    <source src="{{ url_for('static', filename='video/ipooo.mp4') }}" type="video/mp4">
+                    O seu navegador não suporta a reprodução de vídeos.
+                </video>
+            </div>
+        </section>
+
+        <section id="prevencao" class="bloco-conteudo">
+            <h2>Passo 4: Dicas de segurança nas ruas</h2>
+            <p>Muitas vezes, pequenos hábitos evitam que você se torne um alvo fácil.</p>
+
+            <div class="alerta-rua">
+                <h3>Não reaja:</h3>
+                <p>De acordo com orientações da Polícia Civil da Bahia, em situações de assalto, priorize sempre a
+                    preservação da vida.</p>
+                <h3>orientações da Polícia Civil da Bahia:  </h3>
+                <a href="https://www.ba.gov.br/policiacivil/649/dicas-de-seguranca?utm_source=chatgpt.com">Orientações
+                    da Polícia Civil do Estado da Bahia</a>
+
+
+
+
+                <h3>Não ande com o celular na mão: </h3>
+                <p>Mantenha o aparelho guardado para não chamar a atenção e evitar distrações no caminho.</p>
+                <h3>Escolha rotas seguras: </h3>
+                <p>Evite ruas desertas, escuras ou caminhos desconhecidos; prefira locais iluminados e movimentados.</p>
+                <h3>Fique alerta: </h3>
+                <p>Preste atenção ao movimento das pessoas e do ambiente ao seu redor, evitando fones de ouvido
+                    barulhentos.</p>
+
+            </div>
+
+
+        </section>
+
+        <section id="prevencao" class="bloco-conteudo">
+            <h2>Passo 5: Não use senha de desbloqueio fraca</h2>
+            <div class="alerta-rua">
+                <p>Não use senha de desbloqueio fraca: Evite combinações óbvias (como "1234" ou sua data de nascimento)
+                    e ative a biometria ou o reconhecimento facial. Isso impede que terceiros acessem suas contas
+                    bancárias, redes sociais e dados pessoais caso o aparelho seja roubado.</p>
+            </div>
+        </section>
+
+        <section id="prevencao" class="bloco-conteudo">
+            <h2>Passo 6: Ida à delegacia e sua localização</h2>
+            <div class="alerta-rua">
+                <p>Ao chegar à Delegacia de Senhor do Bonfim, em caso de roubo ou perda do celular, leve a caixa do
+                    aparelho. É nela que está o número do IMEI, necessário para realizar o bloqueio total do
+                    dispositivo.</p>
+                <img src="{{ url_for('static', filename='img/caxa.png') }}" alt="caixa celular" class="sss">
+
+                <ol>
+                    <li><strong>Documento de identificação:</strong> RG ou CNH original com foto.</li>
+                    <li><strong>Caixa do celular ou Nota Fiscal:</strong> Essencial para informar o número do IMEI e
+                        comprovar que o aparelho é seu.</li>
+                    <li><strong>Número do CPF:</strong> Caso não esteja impresso no seu documento de identidade.</li>
+                    <li><strong>Detalhes do ocorrido:</strong> Informe o local exato, a data e o horário aproximado do
+                        crime.</li>
+
+                </ol>
+
+                <h3>Localização da Delegacia de Senhor do Bonfim:</h3>
+                <img src="{{ url_for('static', filename='img/local.png') }}" alt="caixa celular" class="sss">
+                <br>
+                <img src="{{ url_for('static', filename='img/maps.png') }}" alt="caixa celular" class="sss">
+
+
+            </div>
+        </section>
+       <p><strong>Desenvolvido por:</strong> Vanderson Costa Macêdo</p>
+    </main>
+
+
+</body>
+
+</html>

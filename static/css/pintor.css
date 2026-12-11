@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    color: #333;
+}
+
+.sss {
+    width: 335px;
+}
+
+header {
+    background: #1931b5;
+    color: white;
+    height: 90px;
+    position: relative;
+}
+
+header h1 {
+    margin: 0;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    white-space: nowrap;
+}
+
+.logo-jr {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 55px;
+    width: auto;
+}
+
+.container-unico {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+.bloco-conteudo {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.bloco-conteudo h2 {
+    color: #1931b5;
+}
+
+.grid-passos {
+    display: flex;
+    gap: 15px;
+}
+
+.passo {
+    flex: 1;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.android {
+    background: #e8f5e9;
+}
+
+.ios {
+    background: #eceff1;
+}
+
+.alerta-senha {
+    background: #fff3cd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.alerta-seguranca {
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.alerta-rua {
+    background: #f8d7da;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.video-site {
+    width: 100%;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        height: auto;
+        padding: 20px;
+    }
+
+    header h1 {
+        position: static;
+        transform: none;
+        text-align: center;
+        white-space: normal;
+        margin-bottom: 20px;
+    }
+
+    .logo-jr {
+        position: static;
+        transform: none;
+        display: block;
+        margin: 0 auto;
+        height: 50px;
+    }
+
+    .grid-passos {
+        flex-direction: column;
+    }
+
+    .sss {
+        width: 100%;
+        max-width: 335px;
+        display: block;
+        margin: 10px auto;
+    }
+}
